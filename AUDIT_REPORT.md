@@ -34,6 +34,10 @@ All API calls now pass through `src/services/api.js`. The Axios instance reads `
 | `getUser` | GET | `/users/:id` |
 | `updateUser` | PUT | `/users/:id` |
 
+## Live validation URL
+
+The locally validated build was exposed temporarily at https://5173-i38izww8g0m8ir0kxm0ya-8d603df6.sg1.manus.computer. This URL is temporary and may expire with the sandbox.
+
 ## Verification checklist
 
 The production build must complete with `npm run build`. The Products page must issue one request on mount rather than an unbounded sequence. A configured token must appear as an Authorization request header. Cart quantity controls must update the displayed quantity and total immediately because state updates are immutable. The service interceptor must log the shared policy for 401, 403, and 5xx responses while preserving rejected promises for the pages to handle.
